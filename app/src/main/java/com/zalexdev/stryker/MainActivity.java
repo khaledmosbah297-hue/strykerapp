@@ -92,7 +92,7 @@ public class MainActivity extends AppCompatActivity {
             R.id.hid_item, R.id.usb_arsenal_item, R.id.macchanger_item));
     private static final java.util.Set<Integer> VM_INDEPENDENT_IDS = new java.util.HashSet<>(java.util.Arrays.asList(
             R.id.dasboard_item, R.id.logs_item, R.id.about_item,
-            R.id.wpair_item, R.id.geomac_item,
+            R.id.wpair_item, R.id.portal_lab_item, R.id.geomac_item,
             R.id.wordlists_item));
     private MetasploitUtils metasploitUtils;
     private ArrayList<WiFINetwork> networks;
@@ -856,6 +856,7 @@ public class MainActivity extends AppCompatActivity {
             if (itemId == R.id.geomac_item) return new GeoMac();
             if (itemId == R.id.nmap_item) return new NmapScanner();
             if (itemId == R.id.wpair_item) return new WpairFragment();
+        if (itemId == R.id.portal_lab_item) return new PortalLabFragment();
             if (itemId == R.id.about_item) return new AboutFragment();
             if (itemId == R.id.logs_item) return new com.zalexdev.stryker.logger.LoggerFragment();
             if (itemId == R.id.vnc_item) return new VNCFragment();
@@ -904,6 +905,7 @@ public class MainActivity extends AppCompatActivity {
         m.put(R.id.hs_item,           new DrawerSpec("Handshakes",       R.drawable.storage,     0xFF00897B));
         m.put(R.id.macchanger_item,   new DrawerSpec("MAC changer",      R.drawable.password,    0xFF1565C0));
         m.put(R.id.wpair_item,        new DrawerSpec("WhisperPair (BLE)", R.drawable.wpair,      0xFF3949AB));
+        m.put(R.id.portal_lab_item, new DrawerSpec("Portal Lab", R.drawable.wifi, 0xFF3949AB));
         m.put(R.id.lan_item,          new DrawerSpec("Local network",    R.drawable.lan,         0xFFAB47BC));
         m.put(R.id.nmap_item,         new DrawerSpec("Nmap",             R.drawable.scanner,     0xFFAB47BC));
         m.put(R.id.nuclei_item,       new DrawerSpec("Web scanner",      R.drawable.webscan,     0xFF3949AB));

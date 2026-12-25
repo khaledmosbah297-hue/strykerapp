@@ -177,6 +177,9 @@
 <include
             android:id="@+id/wpair_item"
             layout="@layout/drawer_row" />
+<include
+            android:id="@+id/portal_lab_item"
+            layout="@layout/drawer_row" />
 
         <com.google.android.material.textview.MaterialTextView
             android:layout_width="wrap_content"
